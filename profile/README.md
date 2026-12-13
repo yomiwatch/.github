@@ -1,11 +1,4 @@
-<p>
-  <a href="https://yomi.watch">
-    <img alt="Yomi" src="https://raw.githubusercontent.com/yomiwatch/.github/main/profile/logo.svg" width="200">
-  </a>
-</p>
-
-**Yomi turns the movies and series on a computer at home into your own streaming service, for
-your TV and your browser.**
+<a href="https://yomi.watch"><img alt="Yomi: your movies and series, your own streaming service. From the computer at home to your TV and your browser." src="https://raw.githubusercontent.com/yomiwatch/.github/main/profile/banner.png" width="100%"></a>
 
 [![Release](https://img.shields.io/github/v/release/yomiwatch/yomi-server?label=release&color=F2B544)](https://github.com/yomiwatch/yomi-server/releases/latest)
 [![Server: AGPL-3.0](https://img.shields.io/badge/server-AGPL--3.0-2F6DB5)](https://github.com/yomiwatch/yomi-server/blob/main/LICENSE)
