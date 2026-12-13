@@ -1,9 +1,6 @@
 <p>
   <a href="https://yomi.watch">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yomiwatch/.github/main/profile/logo-dark.svg">
-      <img alt="Yomi" src="https://raw.githubusercontent.com/yomiwatch/.github/main/profile/logo-light.svg" width="200">
-    </picture>
+    <img alt="Yomi" src="https://raw.githubusercontent.com/yomiwatch/.github/main/profile/logo.svg" width="200">
   </a>
 </p>
 
